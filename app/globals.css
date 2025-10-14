@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary-orange: #F7931E;
+  --coral: #FF6B6B;
+}
+
+body {
+  color: #333;
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-white text-gray-800 px-6 py-2 rounded font-medium hover:bg-gray-100 transition-colors;
+  }
+  
+  .btn-secondary {
+    @apply bg-[#E74C73] text-white px-6 py-2 rounded font-medium hover:bg-[#d43d63] transition-colors;
+  }
+  
+  .btn-blue {
+    @apply bg-[#0D47A1] text-white px-8 py-3 rounded font-medium hover:bg-[#0a3577] transition-colors;
+  }
+}
+
+
