@@ -11,6 +11,10 @@ const montserrat = Montserrat({
 export const metadata: Metadata = {
   title: 'Dawnlight Foundation',
   description: 'Education is a Right, Not a Privilege',
+  icons: {
+    icon: '/favicon.ico',
+    apple: '/images/icon.png',
+  },
 }
 
 export default function RootLayout({

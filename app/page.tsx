@@ -1,4 +1,5 @@
 import Image from 'next/image'
+import Link from 'next/link'
 
 export default function Home() {
   return (
@@ -7,19 +8,21 @@ export default function Home() {
       <header className="bg-[#F5DCC8] px-6 py-4">
         <div className="max-w-7xl mx-auto flex justify-between items-center">
           <div className="flex items-center">
-            <Image 
-              src="/images/logo.avif" 
-              alt="Dawnlight Foundation" 
-              width={200} 
-              height={200}
-              className="w-auto h-16 object-contain"
-            />
+            <Link href="/">
+              <Image 
+                src="/images/logo.avif" 
+                alt="Dawnlight Foundation" 
+                width={200} 
+                height={200}
+                className="w-auto h-16 object-contain"
+              />
+            </Link>
           </div>
           <div className="flex items-center gap-8">
             <nav className="hidden md:flex items-center space-x-8">
-              <a href="#" className="text-gray-700 hover:text-gray-900 text-sm">About</a>
-              <a href="#" className="text-gray-700 hover:text-gray-900 text-sm">Support Us</a>
-              <a href="#" className="text-gray-700 hover:text-gray-900 text-sm">Contact</a>
+              <Link href="/about" className="text-gray-700 hover:text-gray-900 text-sm">About</Link>
+              <Link href="/support" className="text-gray-700 hover:text-gray-900 text-sm">Support Us</Link>
+              <Link href="/contact" className="text-gray-700 hover:text-gray-900 text-sm">Contact</Link>
             </nav>
             <button className="bg-[#0D5F7C] text-white px-5 py-2 text-sm font-medium hover:bg-[#0a4a5f] transition-colors">
               DONATE
@@ -378,11 +381,11 @@ export default function Home() {
           <div>
             <h3 className="font-bold text-gray-800 mb-4 text-base">Quick Links</h3>
             <ul className="space-y-2 text-gray-600 text-xs">
-              <li><a href="#" className="hover:text-orange-500">About</a></li>
-              <li><a href="#" className="hover:text-orange-500">Support Us</a></li>
+              <li><Link href="/about" className="hover:text-orange-500">About</Link></li>
+              <li><Link href="/support" className="hover:text-orange-500">Support Us</Link></li>
               <li><a href="#" className="hover:text-orange-500">News</a></li>
               <li><a href="#" className="hover:text-orange-500">Events</a></li>
-              <li><a href="#" className="hover:text-orange-500">Contact</a></li>
+              <li><Link href="/contact" className="hover:text-orange-500">Contact</Link></li>
             </ul>
           </div>
         </div>
